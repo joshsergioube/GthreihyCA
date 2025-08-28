@@ -1,0 +1,25 @@
+```python
+import random
+
+class Animal:
+    def __init__(self, species, color):
+        self.species = species
+        self.color = color
+
+    def make_sound(self):
+        print("Roar!")
+
+animals = []
+species_list = ["lion", "elephant", "zebra", "giraffe"]
+color_list = ["brown", "gray", "black", "white"]
+
+for i in range(10):
+    species = random.choice(species_list)
+    color = random.choice(color_list)
+    animal = Animal(species, color)
+    animals.append(animal)
+
+for animal in animals:
+    print(f"A {animal.color} {animal.species} appears.")
+    animal.make_sound()
+```
